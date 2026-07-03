@@ -7,16 +7,16 @@ Bioinformatician with a strong foundation in backend development and data analys
 
 ## <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"> A quick get-to-know-me:
 
-```javascript
-const marley = {
-  pronouns: "she" | "her",
-  uptime: "22 years, 11 months, 16 days (as of July 3rd, 2026)",
-  linkedin: "martascx",
-  programmingLanguages: [Python, R, MATLAB, Java],
-  computerLanguages: [HTML, CSS, LaTeX],
-  databaseLanguages: [SQL Server, SQLite],
-  tools: [Git, Docker],
-  realLanguages: [Portuguese, English, French]
+```python
+marley = {
+  "pronouns": "she | her",
+  "uptime": "22 years, 11 months, 16 days (as of July 3rd, 2026)",
+  "linkedin": "martascx",
+  "programmingLanguages": ["Python", "R", "MATLAB", "Java"],
+  "computerLanguages": ["HTML", "CSS", "LaTeX"],
+  "databaseLanguages": ["SQL Server", "SQLite"],
+  "tools": ["Git", "Docker"]",
+  "realLanguages": ["Portuguese", "English", "French"]"
 }
 ```
 
@@ -41,14 +41,14 @@ Here are a few things I've picked up along my learning journey.
 
 
 ## Fun Facts and Pastimes:
-```javascript
-const marty = {
-  hobbies: "gaming, sports, programming, photography, arts, petting dogs",
-  mbti: "intj",
-  birthday: "july 17",
-  nicknames: "marley, martini, marty",
-  favoriteBooks: "norwegian wood, the secret history, blindness",
-  favoriteGames: "persona 5, cyberpunk 2077"
+```python
+marty = {
+  "hobbies": ["gaming", "sports", "programming", "photography", "arts", "petting dogs"],
+  "mbti": "intj",
+  "birthday": "july 17",
+  "nicknames": ["marley", "martini", "marty"],
+  "favoriteBooks": ["norwegian wood", "the secret history", "blindness"],
+  "favoriteGames": ["persona 5", "cyberpunk 2077"]
 }
 
 
