@@ -1,7 +1,7 @@
 
 <h2> Hi, I'm Marta! <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="50"></h2>
 
-Bioinformatician with a strong foundation in backend development and data analysis, with hands-on experience in building web applications and data-driven solutions using Python, R and SQL-based systems, alongside designing reproducible data processing pipelines and being skilled in biological data analysis.
+Bioinformatician with a strong foundation in backend development and data analysis, with hands-on experience in building web applications and data-driven solutions using Python, R and SQL-based systems, alongside designing reproducible data processing pipelines and being skilled in biological data analysis. Currently on the training programme at Natixis in Porto in the network engineering area :)
 
 ### Also, why not have a look at my [website](https://martacarvalho.netlify.app/)?
 
