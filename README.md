@@ -9,11 +9,10 @@ Bioinformatician with a strong foundation in backend development and data analys
 
 ```python
 marley = {
-  "pronouns": "she | her",
-  "uptime": "22 years, 11 months, 16 days (as of July 3rd, 2026)",
+  "uptime": "23 years, 4 months, 25 days (as of December 12th, 2026)",
   "linkedin": "martascx",
-  "programmingLanguages": ["Python", "R", "MATLAB", "Java"],
-  "computerLanguages": ["HTML", "CSS", "LaTeX"],
+  "programmingLanguages": ["Python", "R", "MATLAB", "Java", "C#"],
+  "computerLanguages": ["HTML", "CSS", "LaTeX", "Angular"],
   "databaseLanguages": ["SQL Server", "SQLite"],
   "tools": ["Git", "Docker"]",
   "realLanguages": ["Portuguese", "English", "French"]"
@@ -48,7 +47,7 @@ marty = {
   "birthday": "july 17",
   "nicknames": ["marley", "martini", "marty"],
   "favoriteBooks": ["norwegian wood", "the secret history", "blindness"],
-  "favoriteGames": ["persona 5", "cyberpunk 2077"]
+  "favoriteGames": ["persona 5", "cyberpunk 2077", "anything The Legend of Zelda, essentially"]
 }
 
 
